@@ -17,6 +17,6 @@ concurrency:
 
 jobs:
   notes:
-    uses: GreenTech-Solutions/factorio-mod-tools/.github/workflows/notes.yml@feat/notes-reusable-workflow
+    uses: GreenTech-Solutions/factorio-mod-tools/.github/workflows/notes.yml@v1
     with:
       load-workflow: release.yml
