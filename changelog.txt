@@ -1,31 +1,20 @@
 ---------------------------------------------------------------------------------------------------
-Version: 1.2.3
-Date: 2026-12-08
-  Info:
-    - Re-release of 1.2.2, whose upload to the mod portal failed.
----------------------------------------------------------------------------------------------------
-Version: 1.2.2
-Date: 2026-12-08
-  Info:
-    - The changelog is rewritten in plain words for players, and every version lists the mods it made required, optional, incompatible or removed.
----------------------------------------------------------------------------------------------------
 Version: 1.2.1
 Date: 2026-11-23
   Info:
-    - New thumbnail made of Nexus graphics: the promethium crystal in a hexagon, with the omega lab, the singularity assembler, the matter stabilizer, the photon enrichment chamber, photon electronics and omega components around it.
+    - New thumbnail.
 ---------------------------------------------------------------------------------------------------
 Version: 1.2.0
 Date: 2026-11-23
   Features:
-    - Each Nexus recipe changes as a whole or not at all. Every change the mod skips goes to the log, with a total line.
-    - The portal page, the README and the mod description say what the mod changes.
+    - Recipe changes apply to a whole recipe or not at all. Skipped changes are listed in the log.
   Mods required:
     - Nexus Extended Promethium Endgame (was optional)
 ---------------------------------------------------------------------------------------------------
 Version: 1.1.2
 Date: 2026-11-12
   Balancing:
-    - Prices for Nexus 1.3.8, which made photon electronics cheaper. The advanced microchip, the electronic triode and the photon sensor cost what they cost in Nexus 1.2.9 again.
+    - Updated prices for Nexus 1.3.8. The advanced microchip, electronic triode and photon sensor cost the same as in Nexus 1.2.9 again.
 ---------------------------------------------------------------------------------------------------
 Version: 1.1.1
 Date: 2026-11-09
@@ -36,7 +25,7 @@ Date: 2026-11-09
 Version: 1.1.0
 Date: 2026-11-06
   Features:
-    - For Nexus 1.3.6: passive shield regeneration is on by default. The core pumps and the warp lock apply only with the Nexus-Updated fork, as Nexus does both itself.
+    - Passive shield regeneration is on by default, as in Nexus 1.3.6. Core pumps and the warp lock apply only with the Nexus-Updated fork.
   Bugfixes:
     - Limiter pumps of the zero-point energy engine core follow its quality.
     - Warp drive engines are off while the platform is parked, so it can leave.
