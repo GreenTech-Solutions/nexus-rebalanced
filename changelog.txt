@@ -2,19 +2,21 @@
 Version: 1.2.1
 Date: 2026-11-23
   Info:
-    - New thumbnail.
+    - New thumbnail
 ---------------------------------------------------------------------------------------------------
 Version: 1.2.0
 Date: 2026-11-23
   Features:
-    - Recipe changes apply to a whole recipe or not at all. Skipped changes are listed in the log.
+    - Recipe changes apply to a whole recipe or not at all
+    - Skipped changes are listed in the log
   Mods required:
     - Nexus Extended Promethium Endgame (was optional)
 ---------------------------------------------------------------------------------------------------
 Version: 1.1.2
 Date: 2026-11-12
   Balancing:
-    - Updated prices for Nexus 1.3.8. The advanced microchip, electronic triode and photon sensor cost the same as in Nexus 1.2.9 again.
+    - Updated prices for Nexus 1.3.8
+    - The advanced microchip, electronic triode and photon sensor cost the same as in Nexus 1.2.9 again
 ---------------------------------------------------------------------------------------------------
 Version: 1.1.1
 Date: 2026-11-09
@@ -25,21 +27,22 @@ Date: 2026-11-09
 Version: 1.1.0
 Date: 2026-11-06
   Features:
-    - Passive shield regeneration is on by default, as in Nexus 1.3.6. Core pumps and the warp lock apply only with the Nexus-Updated fork.
+    - Passive shield regeneration is on by default, as in Nexus 1.3.6
+    - Core pumps and the warp lock apply only with the Nexus-Updated fork
   Bugfixes:
-    - Limiter pumps of the zero-point energy engine core follow its quality.
-    - Warp drive engines are off while the platform is parked, so it can leave.
+    - Limiter pumps of the zero-point energy engine core follow its quality
+    - Warp drive engines are off while the platform is parked, so it can leave
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.1
 Date: 2026-10-12
   Bugfixes:
-    - Only the Nexus machines that can get no productivity take beacons.
+    - Only the Nexus machines that can get no productivity take beacons
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-10-09
   Features:
-    - Balance for Nexus: lower prices, beacons on its machines and a faster omega lab.
-    - Zero-point energy engine pumps take the quality of the core.
-    - The warp drive goes only to the Oort cloud and Sol.
-    - Storms calm down.
-    - A shorter road to Nexus with Razi Protocol.
+    - Balance for Nexus: lower prices, beacons on its machines and a faster omega lab
+    - Zero-point energy engine pumps take the quality of the core
+    - The warp drive goes only to the Oort cloud and Sol
+    - Storms calm down
+    - A shorter road to Nexus with Razi Protocol
