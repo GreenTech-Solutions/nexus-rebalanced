@@ -1,34 +1,34 @@
+> Players: the description, downloads and discussion are on the [mod portal page](https://mods.factorio.com/mod/nexus-rebalanced).
+
 # Nexus Rebalanced
 
-Balance changes for [Nexus Extended Promethium Endgame](https://mods.factorio.com/mod/Nexus) by Karu_Kiruna. The mod changes numbers only: it adds no items, machines or technologies.
+Source of the `nexus-rebalanced` mod: balance changes for [Nexus Extended Promethium Endgame](https://mods.factorio.com/mod/Nexus) in Factorio 2.1. It changes numbers of existing prototypes and setting defaults and adds no prototypes of its own.
 
-## What changes
+## Layout
 
-| | Nexus | With this mod |
-| --- | --- | --- |
-| Recipes | 30 endgame recipes cost up to 133 times their earlier inputs, and five parts come out one at a time | Buildings, modules and the advanced photon processor take at most 3 times their earlier inputs. The parts they are made of take their earlier inputs and come out two at a time again |
-| Element 882 separation | 1 second, 0.4 % promethium | 0.5 seconds, 2 % promethium; gold and platinum ore chances doubled |
-| Beacons | No Nexus machine accepts beacon effects | The singularity assembler, the matter stabilizer and both photon enrichment chambers accept them. Machines that can use productivity, and the omega lab, still do not |
-| Omega lab | Research speed 2, 4 module slots | Research speed 20, 6 module slots: faster, and more room for productivity modules |
-| Storms (Nexus-Threat) | Instability only grows | Instability halves every 3 hours, so it settles at a level set by the number of working drills. At full instability there are about half as many lightning strikes |
-| Shield (Nexus-Threat) | Charged by stabilizers only | Also regenerates slowly outside storms |
-| Road to Nexus (razi-protocol) | 2,000,000 km | 300,000 km |
+| Path | What |
+| --- | --- |
+| `data-final-fixes.lua` | Runs everything after Nexus and the optional mods (razi-protocol, Krastorio2, rigor-module) have finished their own `data-final-fixes` |
+| `prototypes/prices.lua` | Recipe inputs, outputs, times and drop chances, the recycling recipes rebuilt from the changed recipes, the same numbers in the rigor-module copies |
+| `prototypes/beacons.lua` | Beacon effects for the four Nexus machines that allow no productivity |
+| `prototypes/omega_lab.lua` | Research speed and module slots of the omega lab |
+| `prototypes/road.lua` | Length of the `solar-system-edge-nexus` connection, only with razi-protocol |
+| `settings-updates.lua` | New defaults for four Nexus-Threat map settings |
+| `lib/expect.lua` | Applies a change only when the current value is the expected one and logs the result |
+| `locale/` | English and Russian text |
+| `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
 
-Recycling recipes follow the changed recipes, so an item never gives back more than it cost.
-
-## Storm settings
-
-The storm and shield changes are new defaults for four map settings of Nexus-Threat: instability half-life (3 hours), lightning chance per 1 % of instability (0.6), lightning attempts per tick (2) and passive shield regeneration (on). You can change them at any time. A save that already had Nexus-Threat keeps the values it has: set them there under Settings → Mod settings → Map.
-
-## Compatibility
-
-- Each change applies only while Nexus has the value this mod expects. If Nexus changes a number, the mod leaves that recipe or value alone and writes a line that starts with `nexus-rebalanced:` to the log.
-- Rigor Module: its copies of the element 882 separation recipe get the same numbers.
-- [Nexus Bosses](https://mods.factorio.com/mod/nexus-bosses): summon beacons are made of omega alloy and photon electronics, so they cost less with this mod.
+Each change names the value Nexus has (`from`) and the value it becomes. When the current value is neither, the change does nothing and the log says so. A recipe changes as a whole or not at all.
 
 ## Checking
 
-Every line the mod writes to `factorio-current.log` starts with `nexus-rebalanced:`. The last ones are the totals, `settings: N of N changes applied` and `prototypes: N of N changes applied`; a change left as it is has its own line with the words `left as it is`. CI loads the mod with Nexus, Nexus-Threat and rigor-module and fails on such a line.
+Every line the mod writes to `factorio-current.log` starts with `nexus-rebalanced:`. The last ones are the totals, `settings: N of N changes applied` and `prototypes: N of N changes applied`. A change left as it is has its own line with the words `left as it is`. CI loads the mod with Nexus, Nexus-Threat and rigor-module and fails on such a line.
+
+## Checks and releases
+
+Checks, the load test and releases run through [factorio-mod-tools](https://github.com/GreenTech-Solutions/factorio-mod-tools) (`.github/workflows/release.yml`). Run `factorio-mod-check` locally before a pull request. A pull request with a release-triggering commit needs a `changes/<name>.<type>` fragment or the `no-notes` label (details in the factorio-mod-tools README). The release workflow writes the version and `changelog.txt`, so do not edit them by hand.
+
+A push to `master` that changes `tools/portal/` or `info.json` publishes the portal page (`.github/workflows/portal.yml`).
 
 ## License
 
