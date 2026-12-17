@@ -10,7 +10,7 @@ You can add the mod to an existing save or remove it. The recipe, beacon and lab
 
 | | Nexus | With this mod |
 | --- | --- | --- |
-| Recipes | Endgame recipes are steep. For example, the omega module MK4 takes 120 omega beams, 100 omega gears, 280 steel plates and 26 thermal plates, among other ingredients. Five parts come out one at a time | The omega module MK4 takes 18 omega beams, 30 omega gears, 84 steel plates and 18 thermal plates, The amounts of its other ingredients stay the same. Other Nexus buildings and modules, the advanced photon processor and some of their parts also cost less to make. The five parts come out two at a time again |
+| Recipes | Endgame recipes are steep. For example, the omega module MK4 takes 120 omega beams, 100 omega gears, 280 steel plates and 26 thermal plates, among other ingredients. Five parts come out one at a time | The omega module MK4 takes 18 omega beams, 30 omega gears, 84 steel plates and 18 thermal plates. The amounts of its other ingredients stay the same. Other Nexus buildings and modules, the advanced photon processor and some of their parts also cost less to make. The five parts come out two at a time again |
 | Element 882 separation | 1 second, 0.4 % promethium | 0.5 seconds, 2 % promethium, twice the chance of gold and platinum ore |
 | Beacons | No Nexus machine accepts beacon effects | The singularity assembler, the matter stabilizer and both photon enrichment chambers accept them. Machines that can use productivity, and the omega lab, still do not |
 | Omega lab | Research speed 2, 4 module slots | Research speed 20, 6 module slots |
