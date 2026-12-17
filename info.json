@@ -4,7 +4,7 @@
   "title": "Nexus Rebalanced",
   "author": "Alex Green",
   "homepage": "https://github.com/GreenTech-Solutions/nexus-rebalanced",
-  "description": "Balance for Nexus Extended Promethium Endgame: cheaper endgame recipes, beacons on four Nexus machines, a faster omega lab, storms that calm down and a shield that regenerates outside storms.",
+  "description": "Cheaper endgame recipes for Nexus Extended Promethium Endgame, beacons on four Nexus machines and a faster omega lab. With Nexus Threat, storms calm down over time and the shield regenerates outside storms.",
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1.0",
