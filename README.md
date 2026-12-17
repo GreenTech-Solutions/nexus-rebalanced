@@ -8,9 +8,9 @@ Source of the `nexus-rebalanced` mod: balance changes for [Nexus Extended Promet
 
 | Path | What |
 | --- | --- |
-| `data-final-fixes.lua` | Runs everything after Nexus and the optional mods (razi-protocol, Krastorio2, rigor-module) have finished their own `data-final-fixes` |
+| `data-final-fixes.lua` | Applies the prototype changes after Nexus and the optional mods (razi-protocol, Krastorio2, rigor-module) have finished their own `data-final-fixes` |
 | `prototypes/prices.lua` | Recipe inputs, outputs, times and drop chances, the recycling recipes rebuilt from the changed recipes, the same numbers in the rigor-module copies |
-| `prototypes/beacons.lua` | Beacon effects for the four Nexus machines that allow no productivity |
+| `prototypes/beacons.lua` | Beacon effects for the four Nexus machines where no productivity applies |
 | `prototypes/omega_lab.lua` | Research speed and module slots of the omega lab |
 | `prototypes/road.lua` | Length of the `solar-system-edge-nexus` connection, only with razi-protocol |
 | `settings-updates.lua` | New defaults for four Nexus-Threat map settings |
@@ -22,7 +22,7 @@ Each change names the value Nexus has (`from`) and the value it becomes. When th
 
 ## Checking
 
-Every line the mod writes to `factorio-current.log` starts with `nexus-rebalanced:`. The last ones are the totals, `settings: N of N changes applied` and `prototypes: N of N changes applied`. A change left as it is has its own line with the words `left as it is`. CI loads the mod with Nexus, Nexus-Threat and rigor-module and fails on such a line.
+Every message the mod writes to `factorio-current.log` starts with `nexus-rebalanced:`, after the time and script location Factorio puts in front. The last ones are the totals, `settings: N of N changes applied` and `prototypes: N of N changes applied`. A change left as it is has its own line with the words `left as it is`. CI loads the mod with Nexus, Nexus-Threat and rigor-module and fails on such a line.
 
 ## Checks and releases
 
