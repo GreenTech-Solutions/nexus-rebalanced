@@ -12,7 +12,6 @@ Source of the `nexus-rebalanced` mod: balance changes for [Nexus Extended Promet
 | `prototypes/prices.lua` | Recipe inputs, outputs, times and drop chances, the recycling recipes rebuilt from the changed recipes, the same numbers in the rigor-module copies |
 | `prototypes/beacons.lua` | Beacon effects for the four Nexus machines where no productivity applies |
 | `prototypes/omega_lab.lua` | Research speed and module slots of the omega lab |
-| `prototypes/road.lua` | Length of the `solar-system-edge-nexus` connection, only with razi-protocol |
 | `settings-updates.lua` | New defaults for four Nexus-Threat map settings |
 | `lib/expect.lua` | Applies a change only when the current value is the expected one and logs the result |
 | `locale/` | English and Russian text |
