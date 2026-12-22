@@ -16,7 +16,7 @@ Source of the `nexus-rebalanced` mod: balance changes for [Nexus Extended Promet
 | `settings-updates.lua` | New defaults for four Nexus-Threat map settings |
 | `lib/expect.lua` | Applies a change only when the current value is the expected one and logs the result |
 | `locale/` | English and Russian text |
-| `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
+| `tools/portal/` | Mod portal page (`description.md`), its gallery (`images/`) and the scripts that publish them |
 
 Each change names the value Nexus has (`from`) and the value it becomes. When the current value is neither, the change does nothing and the log says so. A recipe changes as a whole or not at all.
 
