@@ -2,6 +2,8 @@
 
 Nexus Rebalanced changes the numbers of [Nexus Extended Promethium Endgame](https://mods.factorio.com/mod/Nexus) by Karu_Kiruna. The endgame recipes get cheaper, four Nexus machines take beacons, the omega lab researches faster, and with the new Nexus Threat defaults instability decays over time and storms strike less often. The mod adds no items, machines or technologies.
 
+![Singularity assemblers between beacons, and the cheaper omega module MK4 recipe](https://raw.githubusercontent.com/GreenTech-Solutions/nexus-rebalanced/master/tools/portal/inline/beacons-and-recipes.jpg)
+
 ## Before you install
 
 You can add the mod to an existing save or remove it. The recipe, beacon and lab changes apply the next time the game loads. The storm changes are new defaults for map settings of Nexus Threat, so adding or removing this mod keeps the values a save already has, passive shield regeneration among them. Set them by hand under Settings, Mod settings, Map.
